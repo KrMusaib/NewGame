@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1b4b" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#0f172a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="1"/>
+    </radialGradient>
+
+    <radialGradient id="nebula1" cx="30%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebula2" cx="70%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <style>
+      .twinkle1 { animation: pulseStar 2s infinite alternate ease-in-out; }
+      .twinkle2 { animation: pulseStar 3s infinite alternate ease-in-out 1s; }
+      .twinkle3 { animation: pulseStar 2.5s infinite alternate ease-in-out 0.5s; }
+      .floatBubble1 { animation: floatAnim 6s infinite alternate ease-in-out; }
+      .floatBubble2 { animation: floatAnim 8s infinite alternate ease-in-out 2s; }
+      
+      @keyframes pulseStar {
+        0% { opacity: 0.2; transform: scale(0.8); }
+        100% { opacity: 1; transform: scale(1.3); }
+      }
+
+      @keyframes floatAnim {
+        0% { transform: translateY(0px) rotate(0deg); }
+        100% { transform: translateY(-20px) rotate(10deg); }
+      }
+    </style>
+  </defs>
+
+  <!-- Deep Dark Space Canvas -->
+  <rect width="800" height="600" fill="url(#bgGlow)"/>
+
+  <!-- Glowing Nebulae -->
+  <circle cx="240" cy="180" r="250" fill="url(#nebula1)" />
+  <circle cx="560" cy="420" r="280" fill="url(#nebula2)" />
+
+  <!-- Animated Twinkling Stars -->
+  <g class="twinkle1">
+    <circle cx="100" cy="80" r="3" fill="#fde047" />
+    <circle cx="450" cy="120" r="4" fill="#38bdf8" />
+    <circle cx="700" cy="90" r="3" fill="#f472b6" />
+    <circle cx="200" cy="450" r="3" fill="#4ade80" />
+    <circle cx="620" cy="500" r="4" fill="#fde047" />
+  </g>
+
+  <g class="twinkle2">
+    <circle cx="300" cy="60" r="4" fill="#f472b6" />
+    <circle cx="600" cy="220" r="3" fill="#fde047" />
+    <circle cx="150" cy="300" r="4" fill="#38bdf8" />
+    <circle cx="500" cy="400" r="3" fill="#c084fc" />
+    <circle cx="750" cy="350" r="3" fill="#4ade80" />
+  </g>
+
+  <g class="twinkle3">
+    <polygon points="400,250 403,257 410,258 405,263 406,270 400,266 394,270 395,263 390,258 397,257" fill="#fde047" opacity="0.9"/>
+    <polygon points="180,150 182,155 187,156 183,160 184,165 180,162 176,165 177,160 173,156 178,155" fill="#38bdf8" opacity="0.8"/>
+    <polygon points="650,140 652,145 657,146 653,150 654,155 650,152 646,155 647,150 643,146 648,145" fill="#f472b6" opacity="0.8"/>
+  </g>
+
+  <!-- Floating Planets & Magical Bubbles -->
+  <g class="floatBubble1">
+    <circle cx="120" cy="220" r="22" fill="#38bdf8" opacity="0.4" />
+    <circle cx="120" cy="220" r="18" fill="none" stroke="#7dd3fc" stroke-width="2" opacity="0.7" />
+    <circle cx="680" cy="180" r="28" fill="#c084fc" opacity="0.35" />
+  </g>
+
+  <g class="floatBubble2">
+    <circle cx="320" cy="510" r="25" fill="#f472b6" opacity="0.4" />
+    <circle cx="720" cy="480" r="18" fill="#fde047" opacity="0.35" />
+  </g>
+</svg>

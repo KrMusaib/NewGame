@@ -1,0 +1,163 @@
+export const ALPHABETS = [
+  { letter: 'A', lower: 'a', word: 'Apple', emoji: '🍎', color: '#ff4d4d', sentence: 'A is for Apple!' },
+  { letter: 'B', lower: 'b', word: 'Ball', emoji: '⚽', color: '#3399ff', sentence: 'B is for Ball!' },
+  { letter: 'C', lower: 'c', word: 'Cat', emoji: '🐱', color: '#ff9933', sentence: 'C is for Cat!' },
+  { letter: 'D', lower: 'd', word: 'Dog', emoji: '🐶', color: '#996633', sentence: 'D is for Dog!' },
+  { letter: 'E', lower: 'e', word: 'Elephant', emoji: '🐘', color: '#999999', sentence: 'E is for Elephant!' },
+  { letter: 'F', lower: 'f', word: 'Fish', emoji: '🐟', color: '#33ccff', sentence: 'F is for Fish!' },
+  { letter: 'G', lower: 'g', word: 'Grapes', emoji: '🍇', color: '#9933ff', sentence: 'G is for Grapes!' },
+  { letter: 'H', lower: 'h', word: 'House', emoji: '🏠', color: '#ff6699', sentence: 'H is for House!' },
+  { letter: 'I', lower: 'i', word: 'Ice Cream', emoji: '🍦', color: '#ffcc66', sentence: 'I is for Ice Cream!' },
+  { letter: 'J', lower: 'j', word: 'Juice', emoji: '🧃', color: '#ff9900', sentence: 'J is for Juice!' },
+  { letter: 'K', lower: 'k', word: 'Kite', emoji: '🪁', color: '#66cc66', sentence: 'K is for Kite!' },
+  { letter: 'L', lower: 'l', word: 'Lion', emoji: '🦁', color: '#ffaa00', sentence: 'L is for Lion!' },
+  { letter: 'M', lower: 'm', word: 'Monkey', emoji: '🐒', color: '#bb7733', sentence: 'M is for Monkey!' },
+  { letter: 'N', lower: 'n', word: 'Nest', emoji: '🪹', color: '#886644', sentence: 'N is for Nest!' },
+  { letter: 'O', lower: 'o', word: 'Owl', emoji: '🦉', color: '#aa7744', sentence: 'O is for Owl!' },
+  { letter: 'P', lower: 'p', word: 'Penguin', emoji: '🐧', color: '#333344', sentence: 'P is for Penguin!' },
+  { letter: 'Q', lower: 'q', word: 'Queen', emoji: '👑', color: '#ffcc00', sentence: 'Q is for Queen!' },
+  { letter: 'R', lower: 'r', word: 'Rainbow', emoji: '🌈', color: '#ff33aa', sentence: 'R is for Rainbow!' },
+  { letter: 'S', lower: 's', word: 'Sun', emoji: '☀️', color: '#ffbb00', sentence: 'S is for Sun!' },
+  { letter: 'T', lower: 't', word: 'Tree', emoji: '🌲', color: '#22aa55', sentence: 'T is for Tree!' },
+  { letter: 'U', lower: 'u', word: 'Umbrella', emoji: '☂️', color: '#aa44ff', sentence: 'U is for Umbrella!' },
+  { letter: 'V', lower: 'v', word: 'Violin', emoji: '🎻', color: '#bb6622', sentence: 'V is for Violin!' },
+  { letter: 'W', lower: 'w', word: 'Watermelon', emoji: '🍉', color: '#ff3366', sentence: 'W is for Watermelon!' },
+  { letter: 'X', lower: 'x', word: 'Xylophone', emoji: '🎼', color: '#00cccc', sentence: 'X is for Xylophone!' },
+  { letter: 'Y', lower: 'y', word: 'Yo-Yo', emoji: '🪀', color: '#ff6600', sentence: 'Y is for Yo-Yo!' },
+  { letter: 'Z', lower: 'z', word: 'Zebra', emoji: '🦓', color: '#444444', sentence: 'Z is for Zebra!' }
+];
+
+export const NUMBERS = [
+  { number: 1, word: 'One', emoji: '🎈', itemName: 'Balloons', color: '#ff4d4d' },
+  { number: 2, word: 'Two', emoji: '🦆', itemName: 'Ducks', color: '#ffaa00' },
+  { number: 3, word: 'Three', emoji: '⭐', itemName: 'Stars', color: '#ffcc00' },
+  { number: 4, word: 'Four', emoji: '🍎', itemName: 'Apples', color: '#ff3366' },
+  { number: 5, word: 'Five', emoji: '🚗', itemName: 'Cars', color: '#3399ff' },
+  { number: 6, word: 'Six', emoji: '🦋', itemName: 'Butterflies', color: '#cc66ff' },
+  { number: 7, word: 'Seven', emoji: '🍰', itemName: 'Cakes', color: '#ff66b2' },
+  { number: 8, word: 'Eight', emoji: '🍓', itemName: 'Strawberries', color: '#ff3333' },
+  { number: 9, word: 'Nine', emoji: '🚀', itemName: 'Rockets', color: '#33cc99' },
+  { number: 10, word: 'Ten', emoji: '🎁', itemName: 'Presents', color: '#aa44ff' },
+  { number: 11, word: 'Eleven', emoji: '🍦', itemName: 'Ice Creams', color: '#ffcc66' },
+  { number: 12, word: 'Twelve', emoji: '🍕', itemName: 'Pizza Slices', color: '#ff9900' },
+  { number: 13, word: 'Thirteen', emoji: '🐱', itemName: 'Kittens', color: '#ff88aa' },
+  { number: 14, word: 'Fourteen', emoji: '⚽', itemName: 'Soccer Balls', color: '#38bdf8' },
+  { number: 15, word: 'Fifteen', emoji: '🍩', itemName: 'Donuts', color: '#c084fc' },
+  { number: 16, word: 'Sixteen', emoji: '🌻', itemName: 'Sunflowers', color: '#facc15' },
+  { number: 17, word: 'Seventeen', emoji: '🧁', itemName: 'Cupcakes', color: '#f472b6' },
+  { number: 18, word: 'Eighteen', emoji: '🍒', itemName: 'Cherries', color: '#ef4444' },
+  { number: 19, word: 'Nineteen', emoji: '🥑', itemName: 'Avocados', color: '#4ade80' },
+  { number: 20, word: 'Twenty', emoji: '🎉', itemName: 'Party Poppers', color: '#fb923c' }
+];
+
+export const COLORS = [
+  { name: 'Red', hex: '#ff3344', emoji: '🔴', sample: '🍎 Apple' },
+  { name: 'Blue', hex: '#2563eb', emoji: '🔵', sample: '🌊 Ocean' },
+  { name: 'Green', hex: '#16a34a', emoji: '🟢', sample: '🍃 Leaf' },
+  { name: 'Yellow', hex: '#eab308', emoji: '🟡', sample: '☀️ Sun' },
+  { name: 'Orange', hex: '#ea580c', emoji: '🟠', sample: '🍊 Orange' },
+  { name: 'Purple', hex: '#9333ea', emoji: '🟣', sample: '🍇 Grapes' },
+  { name: 'Pink', hex: '#ec4899', emoji: '🩷', sample: '🌸 Flower' },
+  { name: 'Brown', hex: '#854d0e', emoji: '🤎', sample: '🐻 Bear' },
+  { name: 'Black', hex: '#1e293b', emoji: '🖤', sample: '🐈‍⬛ Black Cat' },
+  { name: 'White', hex: '#f8fafc', emoji: '🤍', sample: '☁️ Cloud' },
+  { name: 'Gold', hex: '#eab308', emoji: '🪙', sample: '👑 Crown' },
+  { name: 'Cyan', hex: '#06b6d4', emoji: '🩵', sample: '💎 Gem' },
+  { name: 'Magenta', hex: '#d946ef', emoji: '💖', sample: '🌺 Orchid' },
+  { name: 'Lime', hex: '#84cc16', emoji: '🟢', sample: '🍈 Lime' }
+];
+
+export const SHAPES = [
+  { name: 'Circle', emoji: '⚪', description: 'Round like a ball with no corners!', color: '#ff5722' },
+  { name: 'Square', emoji: '🟦', description: 'Four equal straight sides!', color: '#2196f3' },
+  { name: 'Triangle', emoji: '🔺', description: 'Three pointed corners!', color: '#4caf50' },
+  { name: 'Star', emoji: '🌟', description: 'Shines bright in the sky with 5 points!', color: '#ffeb3b' },
+  { name: 'Heart', emoji: '🩷', description: 'Full of love and affection!', color: '#e91e63' },
+  { name: 'Diamond', emoji: '🔷', description: 'Sparkles like a precious gem!', color: '#9c27b0' },
+  { name: 'Oval', emoji: '🥚', description: 'Stretched round shape like an egg!', color: '#ff9800' },
+  { name: 'Rectangle', emoji: '📱', description: 'Two long sides and two short sides!', color: '#00bcd4' },
+  { name: 'Hexagon', emoji: '🛑', description: 'Six strong equal sides like a honeycomb!', color: '#ef4444' },
+  { name: 'Crescent Moon', emoji: '🌙', description: 'Curved shape like the night moon!', color: '#facc15' },
+  { name: 'Pentagon', emoji: '⬟', description: 'Five straight equal sides!', color: '#8b5cf6' },
+  { name: 'Cross', emoji: '➕', description: 'Plus sign shape with 4 arms!', color: '#ec4899' },
+  { name: 'Cube', emoji: '🧊', description: '3D box shape with 6 square faces!', color: '#38bdf8' },
+  { name: 'Arrow', emoji: '➡️', description: 'Points the direction to go!', color: '#4ade80' }
+];
+
+export const ANIMALS = [
+  { name: 'Lion', emoji: '🦁', soundText: 'Roar!', fact: 'The King of the Jungle!', color: '#ff9800' },
+  { name: 'Elephant', emoji: '🐘', soundText: 'Trumpet!', fact: 'Has a huge trunk and giant ears!', color: '#78909c' },
+  { name: 'Monkey', emoji: '🐒', soundText: 'Ooh ooh aah aah!', fact: 'Loves eating bananas and swinging!', color: '#8d6e63' },
+  { name: 'Dog', emoji: '🐶', soundText: 'Woof woof!', fact: 'Man\'s best friend!', color: '#a1887f' },
+  { name: 'Cat', emoji: '🐱', soundText: 'Meow meow!', fact: 'Loves sleeping and purring!', color: '#ffb74d' },
+  { name: 'Duck', emoji: '🦆', soundText: 'Quack quack!', fact: 'Loves swimming in the pond!', color: '#4db6ac' },
+  { name: 'Frog', emoji: '🐸', soundText: 'Ribbit ribbit!', fact: 'Jumps high in the air!', color: '#81c784' },
+  { name: 'Cow', emoji: '🐮', soundText: 'Moo moo!', fact: 'Gives us fresh milk!', color: '#e0e0e0' },
+  { name: 'Bear', emoji: '🐻', soundText: 'Grrr!', fact: 'Loves sweet honey and warm hugs!', color: '#854d0e' },
+  { name: 'Rabbit', emoji: '🐰', soundText: 'Hop hop!', fact: 'Has long floppy ears and loves carrots!', color: '#f472b6' },
+  { name: 'Owl', emoji: '🦉', soundText: 'Hoot hoot!', fact: 'Wise night bird with huge round eyes!', color: '#a855f7' },
+  { name: 'Penguin', emoji: '🐧', soundText: 'Honk honk!', fact: 'Waddles on ice and swims in cold waters!', color: '#38bdf8' },
+  { name: 'Tiger', emoji: '🐯', soundText: 'Roar!', fact: 'Fast big cat with black and orange stripes!', color: '#fb923c' },
+  { name: 'Giraffe', emoji: '🦒', soundText: 'Munch munch!', fact: 'Has a super long neck to reach high tree leaves!', color: '#facc15' },
+  { name: 'Zebra', emoji: '🦓', soundText: 'Neigh!', fact: 'Has unique black and white stripes!', color: '#94a3b8' },
+  { name: 'Dolphin', emoji: '🐬', soundText: 'Click click!', fact: 'Smart ocean friend that leaps out of water!', color: '#06b6d4' },
+  { name: 'Panda', emoji: '🐼', soundText: 'Chomp chomp!', fact: 'Fluffy black and white bear that loves bamboo!', color: '#cbd5e1' },
+  { name: 'Koala', emoji: '🐨', soundText: 'Yawn!', fact: 'Cute Australian bear that loves eucalyptus trees!', color: '#94a3b8' },
+  { name: 'Fox', emoji: '🦊', soundText: 'Yip yip!', fact: 'Clever orange woodland animal with bushy tail!', color: '#ea580c' },
+  { name: 'Bee', emoji: '🐝', soundText: 'Buzzz buzzz!', fact: 'Collects nectar to make sweet golden honey!', color: '#eab308' }
+];
+
+export const FRUITS_VEGGIES = [
+  { name: 'Apple', type: 'Fruit', emoji: '🍎', color: '#ef4444', fact: 'Sweet and crunchy! Gives you energy!' },
+  { name: 'Banana', type: 'Fruit', emoji: '🍌', color: '#facc15', fact: 'Packed with potassium for strong muscles!' },
+  { name: 'Orange', type: 'Fruit', emoji: '🍊', color: '#fb923c', fact: 'Full of Vitamin C to keep you healthy!' },
+  { name: 'Strawberry', type: 'Fruit', emoji: '🍓', color: '#ff3366', fact: 'Juicy and delicious red berries!' },
+  { name: 'Carrot', type: 'Vegetable', emoji: '🥕', color: '#f97316', fact: 'Great for super sharp eyesight!' },
+  { name: 'Broccoli', type: 'Vegetable', emoji: '🥦', color: '#22c55e', fact: 'Looks like tiny green trees for super strength!' },
+  { name: 'Corn', type: 'Vegetable', emoji: '🌽', color: '#eab308', fact: 'Sweet yellow kernels loved by everyone!' },
+  { name: 'Watermelon', type: 'Fruit', emoji: '🍉', color: '#f43f5e', fact: 'Refreshing and full of water on warm days!' },
+  { name: 'Grapes', type: 'Fruit', emoji: '🍇', color: '#a855f7', fact: 'Tasty purple berries that grow in bunches!' },
+  { name: 'Pineapple', type: 'Fruit', emoji: '🍍', color: '#eab308', fact: 'Tropical fruit with a golden crown!' },
+  { name: 'Peach', type: 'Fruit', emoji: '🍑', color: '#fb923c', fact: 'Soft and sweet summer fruit!' },
+  { name: 'Cherry', type: 'Fruit', emoji: '🍒', color: '#dc2626', fact: 'Tiny round red fruits that come in pairs!' },
+  { name: 'Mango', type: 'Fruit', emoji: '🥭', color: '#f59e0b', fact: 'The king of tropical fruits! Super sweet!' },
+  { name: 'Pear', type: 'Fruit', emoji: '🍐', color: '#84cc16', fact: 'Juicy bell-shaped green fruit!' },
+  { name: 'Tomato', type: 'Vegetable', emoji: '🍅', color: '#ef4444', fact: 'Red and juicy, used in yummy pizza sauce!' },
+  { name: 'Avocado', type: 'Fruit', emoji: '🥑', color: '#15803d', fact: 'Creamy green superfood packed with healthy fats!' },
+  { name: 'Cucumber', type: 'Vegetable', emoji: '🥒', color: '#22c55e', fact: 'Cool, crisp green veggie for salads!' },
+  { name: 'Potato', type: 'Vegetable', emoji: '🥔', color: '#a16207', fact: 'Versatile veggie used to make yummy mashed potatoes!' },
+  { name: 'Eggplant', type: 'Vegetable', emoji: '🍆', color: '#7e22ce', fact: 'Shiny purple veggie packed with nutrients!' },
+  { name: 'Pumpkin', type: 'Vegetable', emoji: '🎃', color: '#ea580c', fact: 'Big round orange squash used for Halloween pies!' }
+];
+
+export const VEHICLES = [
+  { name: 'Rocket', emoji: '🚀', soundText: '3... 2... 1... Blast Off!', color: '#38bdf8', description: 'Flies all the way into outer space!' },
+  { name: 'Race Car', emoji: '🏎️', soundText: 'Vroom vroom!', color: '#ef4444', description: 'Drives super fast on the race track!' },
+  { name: 'Airplane', emoji: '✈️', soundText: 'Whoosh!', color: '#c084fc', description: 'Soars high above the clouds!' },
+  { name: 'School Bus', emoji: '🚌', soundText: 'Honk honk!', color: '#facc15', description: 'Takes happy kids to school every morning!' },
+  { name: 'Fire Truck', emoji: '🚒', soundText: 'Wee-woo wee-woo!', color: '#f43f5e', description: 'Helps brave firefighters put out fires!' },
+  { name: 'Train', emoji: '🚂', soundText: 'Choo choo!', color: '#8b5cf6', description: 'Rides on tracks across long distances!' },
+  { name: 'Bicycle', emoji: '🚲', soundText: 'Ring ring!', color: '#4ade80', description: 'Fun to ride with protective helmet!' },
+  { name: 'Submarine', emoji: '🤿', soundText: 'Blub blub!', color: '#06b6d4', description: 'Explores deep under the ocean blue!' },
+  { name: 'Helicopter', emoji: '🚁', soundText: 'Chop chop chop!', color: '#fb923c', description: 'Spins top propellers to hover in the air!' },
+  { name: 'Police Car', emoji: '🚓', soundText: 'Siren wee-woo!', color: '#2563eb', description: 'Helps police officers keep our city safe!' },
+  { name: 'Ambulance', emoji: '🚑', soundText: 'Bee-boo bee-boo!', color: '#dc2626', description: 'Rushes patients safely to the hospital!' },
+  { name: 'Tractor', emoji: '🚜', soundText: 'Chug chug!', color: '#16a34a', description: 'Helps farmers plow fields and harvest crops!' },
+  { name: 'Cruise Ship', emoji: '🛳️', soundText: 'Toot toot!', color: '#0284c7', description: 'Giant floating hotel across oceans!' },
+  { name: 'Sailboat', emoji: '⛵', soundText: 'Splash splash!', color: '#38bdf8', description: 'Uses wind sails to glide over water!' },
+  { name: 'Scooter', emoji: '🛵', soundText: 'Beep beep!', color: '#f472b6', description: 'Zippy two-wheeler for quick neighborhood rides!' },
+  { name: 'Hot Air Balloon', emoji: '🎈', soundText: 'Floating high!', color: '#ec4899', description: 'Giant colorful balloon floating smoothly in the sky!' },
+  { name: 'Monster Truck', emoji: '🚚', soundText: 'Rumble rumble!', color: '#b91c1c', description: 'Has giant wheels to crush obstacle courses!' },
+  { name: 'Space Shuttle', emoji: '🛰️', soundText: 'Beep boop space transmission!', color: '#6366f1', description: 'Orbits planet Earth to research space stars!' }
+];
+
+export const PIANO_KEYS = [
+  { note: 'C', label: 'Do', freq: 261.63, color: '#ef4444' },
+  { note: 'D', label: 'Re', freq: 293.66, color: '#f97316' },
+  { note: 'E', label: 'Mi', freq: 329.63, color: '#facc15' },
+  { note: 'F', label: 'Fa', freq: 349.23, color: '#22c55e' },
+  { note: 'G', label: 'Sol', freq: 392.00, color: '#38bdf8' },
+  { note: 'A', label: 'La', freq: 440.00, color: '#a855f7' },
+  { note: 'B', label: 'Ti', freq: 493.88, color: '#ec4899' },
+  { note: 'C2', label: 'High Do', freq: 523.25, color: '#f43f5e' }
+];
